@@ -16,6 +16,17 @@ body{padding-bottom:calc(92px + env(safe-area-inset-bottom, 0px))}
 .contact-whatsapp{right:calc(20px + env(safe-area-inset-right, 0px));background:#167a43}
 .contact-phone:hover{background:#28543b}.contact-whatsapp:hover{background:#116338}
 @media(max-width:480px){.contact-float{bottom:calc(12px + env(safe-area-inset-bottom, 0px));padding:11px 14px;font-size:.85rem;gap:7px}.contact-phone{left:calc(12px + env(safe-area-inset-left, 0px))}.contact-whatsapp{right:calc(12px + env(safe-area-inset-right, 0px))}.contact-float svg{width:22px;height:22px}}
+
+/* İletişim düğmeleri: %30 büyütme ve kısa titreşim */
+body{padding-bottom:calc(112px + env(safe-area-inset-bottom, 0px))}
+.contact-float{gap:11.7px;min-height:67.6px;padding:15.6px 24.7px;font-size:1.235rem;animation:contact-wiggle 6s ease-in-out 2s infinite;}
+.contact-float svg{width:31.2px;height:31.2px}
+.contact-whatsapp{animation-delay:3s}
+@keyframes contact-wiggle{0%, 14%, 100%{transform:translateX(0) rotate(0)} 2%,6%,10%{transform:translateX(-2px) rotate(-3deg)} 4%,8%,12%{transform:translateX(2px) rotate(3deg)}}
+.contact-float:hover,.contact-float:focus-visible{animation-play-state:paused}
+@media(max-width:480px){.contact-float{padding:14.3px 18.2px;font-size:1.105rem;gap:9.1px}.contact-float svg{width:28.6px;height:28.6px}}
+@media(max-width:340px){.contact-float{padding-inline:12px;gap:6px}}
+@media(prefers-reduced-motion:reduce){.contact-float{animation:none}}
 </style></head>
 <body><a class="skip" href="#icerik">İçeriğe geç</a>
 <header><nav class="wrap nav" aria-label="Ana menü"><a class="brand" href="#anasayfa"><img src="logo.png" alt="Öz Psikoloji logosu" width="96" height="96"><span>Öz Psikoloji</span></a><div class="navlinks"><a href="#hakkimda">Hakkımda</a><a href="#yaklasim">Terapi yaklaşımı</a><a href="#alanlar">Çalışma alanları</a><a href="#egitimler">Eğitimler</a></div></nav></header>
